@@ -1,0 +1,744 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+/* Ocultar correctamente las pantallas que tienen hidden */
+[hidden] {
+    display: none !important;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f3f6fb;
+    color: #26364b;
+}
+
+/* ELEMENTOS OCULTOS */
+
+[hidden] {
+    display: none !important;
+}
+
+/* BOTONES */
+
+.boton {
+    display: inline-block;
+    background: #2696cf;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: #1476ae;
+    transform: translateY(-2px);
+}
+
+/* =================================
+   PÁGINA PÚBLICA
+================================= */
+
+#paginaPublica {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.public-header {
+    background: white;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 12px #243b5310;
+    gap: 15px;
+}
+
+.public-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.public-logo img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.public-logo h2 {
+    color: #17365d;
+    font-size: 22px;
+}
+
+.public-logo h2 span {
+    color: #2696cf;
+}
+
+.public-logo small {
+    display: block;
+    color: #8290a3;
+    font-size: 10px;
+}
+
+.public-contenido {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+
+/* BIENVENIDA */
+
+.bienvenida {
+    background: linear-gradient(120deg, #17365d, #2879b7);
+    color: white;
+    border-radius: 15px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    min-height: 230px;
+}
+
+.etiqueta {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #9ee3fa;
+}
+
+.bienvenida h1 {
+    font-size: 29px;
+    margin: 12px 0;
+}
+
+.bienvenida p {
+    font-size: 13px;
+    color: #e0eaf6;
+    max-width: 580px;
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+.icono {
+    font-size: 90px;
+}
+
+/* =================================
+   FORMULARIOS
+================================= */
+
+.seccion {
+    margin-top: 45px;
+    scroll-margin-top: 25px;
+}
+
+.encabezado {
+    margin-bottom: 20px;
+}
+
+.encabezado h2 {
+    font-size: 22px;
+}
+
+.encabezado p {
+    color: #8491a4;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.formulario {
+    background: white;
+    padding: 28px;
+    border-radius: 13px;
+    box-shadow: 0 3px 15px #243b530d;
+}
+
+.grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+    flex: 1;
+    min-width: 0;
+}
+
+.grupo label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #354b65;
+}
+
+.grupo input,
+.grupo select,
+.grupo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce3ec;
+    border-radius: 7px;
+    outline: none;
+    background: #fbfcfe;
+    color: #354b65;
+    font-size: 12px;
+}
+
+.grupo input:focus,
+.grupo select:focus,
+.grupo textarea:focus {
+    border-color: #3484c1;
+    box-shadow: 0 0 0 3px #3484c120;
+}
+
+.grupo textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.fila {
+    display: flex;
+    gap: 20px;
+}
+
+#mensaje,
+#mensajeLogin {
+    margin-top: 15px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =================================
+   LOGIN ADMINISTRADOR
+================================= */
+
+.pantalla-login {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #17365d, #2879b7);
+    z-index: 999999;
+}
+
+.login-contenedor {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 35px #102b4933;
+}
+
+.login-contenedor img {
+    display: block;
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    margin: 15px auto 10px;
+}
+
+.login-contenedor h1 {
+    color: #17365d;
+    font-size: 30px;
+}
+
+.login-contenedor h1 span {
+    color: #2696cf;
+}
+
+.login-eslogan {
+    font-size: 11px;
+    color: #71849b;
+    margin: 8px 0 25px;
+    font-style: italic;
+}
+
+.login-contenedor label {
+    display: block;
+    text-align: left;
+    font-size: 12px;
+    margin: 15px 0 7px;
+}
+
+.login-contenedor input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce3ec;
+    border-radius: 8px;
+}
+
+.login-contenedor button[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* =================================
+   BARRA LATERAL ADMINISTRADOR
+================================= */
+
+#panelAdministrador {
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 265px;
+    height: 100vh;
+    background: #17365d;
+    color: white;
+    padding: 25px 18px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: white;
+    padding: 4px;
+}
+
+.logo-texto h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.logo-texto h2 span {
+    color: #65c7e8;
+}
+
+.logo-texto p {
+    font-size: 10px;
+    color: #d5e4f6;
+}
+
+.logo-texto small {
+    font-size: 9px;
+    color: #d5e4f6;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 35px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #e1ebf7;
+    padding: 13px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: #28517e;
+    color: white;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    border-top: 1px solid #496486;
+    padding-top: 18px;
+    color: #d5e4f6;
+}
+
+.sidebar-footer p {
+    font-weight: 700;
+}
+
+.sidebar-footer small {
+    font-size: 10px;
+}
+
+/* =================================
+   CONTENIDO ADMINISTRATIVO
+================================= */
+
+.contenido {
+    width: calc(100% - 265px);
+    margin-left: 265px;
+    padding: 28px 35px;
+}
+
+.contenido header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+.contenido header h2 {
+    font-size: 22px;
+}
+
+.contenido header p {
+    font-size: 13px;
+    color: #8290a3;
+}
+
+.usuario {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.usuario strong,
+.usuario small {
+    display: block;
+}
+
+.usuario strong {
+    font-size: 13px;
+}
+
+.usuario small {
+    font-size: 11px;
+    color: #8290a3;
+}
+
+.avatar {
+    width: 42px;
+    height: 42px;
+    background: #dcecf9;
+    color: #2466a5;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+}
+
+/* =================================
+   ESTADÍSTICAS
+================================= */
+
+.titulo {
+    margin: 30px 0 18px;
+    font-size: 19px;
+}
+
+.estadisticas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    border-left: 4px solid #3484c1;
+    box-shadow: 0 3px 12px #243b5310;
+}
+
+.tarjeta span {
+    font-size: 12px;
+    color: #75859b;
+}
+
+.tarjeta h2 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.tarjeta p {
+    font-size: 11px;
+    color: #9aa6b5;
+}
+
+.tarjeta.pendiente {
+    border-color: #e99b36;
+}
+
+.tarjeta.revision {
+    border-color: #9671d4;
+}
+
+.tarjeta.solucionado {
+    border-color: #36aa7b;
+}
+
+/* =================================
+   TABLA DE REPORTES
+================================= */
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #243b530d;
+}
+
+table {
+    width: 100%;
+    min-width: 1150px;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #eaf2fa;
+}
+
+th {
+    color: #36516e;
+    font-size: 11px;
+    padding: 16px 12px;
+    text-align: left;
+}
+
+td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #edf0f4;
+    font-size: 11px;
+    vertical-align: middle;
+}
+
+td select {
+    padding: 7px;
+    border: 1px solid #dce3ec;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+.estado {
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.estado-pendiente {
+    background: #fff0d9;
+    color: #b6751b;
+}
+
+.estado-revision {
+    background: #eee6ff;
+    color: #7954b4;
+}
+
+.estado-solucionado {
+    background: #dcf6e9;
+    color: #218456;
+}
+
+/* =================================
+   ÁREAS INSTITUCIONALES
+================================= */
+
+.areas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+}
+
+.area-card {
+    background: white;
+    padding: 25px 15px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 0 3px 12px #243b530d;
+    transition: 0.3s;
+}
+
+.area-card:hover {
+    transform: translateY(-4px);
+}
+
+.area-card h3 {
+    font-size: 12px;
+    margin-top: 12px;
+    color: #48617e;
+}
+
+/* =================================
+   GRÁFICO
+================================= */
+
+.grafico {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.barra-item {
+    display: grid;
+    grid-template-columns: 110px 1fr 45px;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    font-size: 12px;
+}
+
+.barra-fondo {
+    background: #edf1f6;
+    height: 13px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.barra {
+    height: 100%;
+    width: 0%;
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+
+.naranja {
+    background: #efa83d;
+}
+
+.morada {
+    background: #9671d4;
+}
+
+.verde {
+    background: #36aa7b;
+}
+
+/* =================================
+   PIE DE PÁGINA
+================================= */
+
+footer {
+    margin-top: 60px;
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid #dce3ec;
+    color: #73849a;
+}
+
+footer h3 {
+    color: #2878b9;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 12px;
+}
+
+footer small {
+    font-size: 10px;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 1100px) {
+
+    .estadisticas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .areas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .contenido {
+        width: 100%;
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    #panelAdministrador {
+        display: block;
+    }
+
+    .fila {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .bienvenida {
+        padding: 25px;
+    }
+
+    .icono {
+        font-size: 55px;
+    }
+
+    .contenido header {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .estadisticas,
+    .areas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .public-header {
+        flex-wrap: wrap;
+    }
+
+    .public-contenido {
+        width: 94%;
+    }
+
+    .bienvenida h1 {
+        font-size: 22px;
+    }
+
+    .formulario {
+        padding: 18px;
+    }
+
+    .barra-item {
+        grid-template-columns: 85px 1fr 40px;
+        gap: 8px;
+    }
+   .eslogan {
+        font-size: 12px;
+        color: #64748b;
+        font-style: italic;
+        margin-top: 5px;
+        letter-spacing: 1px;
+   }
+}
